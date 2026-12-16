@@ -1,0 +1,606 @@
+{
+  "model": "gpt-6-luna",
+  "prompt_version": 2,
+  "entries": {
+    "African hunting dog": {
+      "stage1": "An African hunting dog has mottled black, tan, and white fur with a short, coarse-looking texture.",
+      "stage2": "An African hunting dog has a lean, long-legged outline, angular muzzle, and rounded ears.",
+      "stage3": "An African hunting dog shows large rounded ears, a narrow face, long legs, and irregular coat patches.",
+      "stage4": "An African hunting dog stands on open grassland, its patchy coat and large ears clearly visible."
+    },
+    "Arctic fox": {
+      "stage1": "An Arctic fox has dense white or gray fur, often with dark markings and a fluffy tail.",
+      "stage2": "An Arctic fox has a compact oval body, pointed ears, a narrow muzzle, and a bushy tail.",
+      "stage3": "An Arctic fox’s small upright ears and dark nose sit above short legs and a thick, full tail.",
+      "stage4": "An Arctic fox stands on pale snow, its thick coat and bushy tail outlined against a wintry background."
+    },
+    "French bulldog": {
+      "stage1": "A French bulldog has a short, smooth coat, commonly brindle, fawn, cream, or white with dark patches.",
+      "stage2": "A French bulldog has a stocky rectangular outline, broad head, short muzzle, and upright rounded ears.",
+      "stage3": "A French bulldog’s large batlike ears frame a wrinkled face above a broad chest and short legs.",
+      "stage4": "A French bulldog sits or stands close to the ground, showing its compact body and distinctive upright ears."
+    },
+    "Gordon setter": {
+      "stage1": "A Gordon setter has glossy black fur with rich tan markings on its muzzle, legs, and chest.",
+      "stage2": "A Gordon setter has a long, lean outline, hanging ears, feathered legs, and a sweeping tail.",
+      "stage3": "A Gordon setter’s long black coat frames tan eyebrows and lower legs, with feathering along its chest and tail.",
+      "stage4": "A Gordon setter stands with its long coat and feathered tail visible, often against a grassy outdoor setting."
+    },
+    "Ibizan hound": {
+      "stage1": "An Ibizan hound has a smooth reddish-brown or white coat, sometimes with patches of both colors.",
+      "stage2": "An Ibizan hound has a slender angular outline, long legs, a narrow head, and tall pointed ears.",
+      "stage3": "An Ibizan hound’s erect ears rise above an elongated muzzle, deep chest, tucked waist, and slim legs.",
+      "stage4": "An Ibizan hound stands in profile, its tall ears and lean body clearly visible against an open background."
+    },
+    "Newfoundland": {
+      "stage1": "A Newfoundland has a thick, shaggy black, brown, gray, or black-and-white coat.",
+      "stage2": "A Newfoundland has a massive rounded outline, broad head, heavy body, and thick legs.",
+      "stage3": "A Newfoundland’s broad muzzle and small ears sit above a deep chest, large paws, and dense coat.",
+      "stage4": "A Newfoundland fills much of the view, its shaggy body and broad face visible in an outdoor or home setting."
+    },
+    "Saluki": {
+      "stage1": "A Saluki has a smooth cream, tan, red, black, or white coat with silky feathering.",
+      "stage2": "A Saluki has a narrow, graceful outline, long legs, drooping ears, and a curved feathered tail.",
+      "stage3": "A Saluki’s slender head and deep chest lead to a tucked waist, fine legs, and flowing ear fringes.",
+      "stage4": "A Saluki stands or runs with its slim frame and feathered tail visible against an open landscape."
+    },
+    "Tibetan mastiff": {
+      "stage1": "A Tibetan mastiff has a dense, long coat, often black, brown, or gold with lighter markings.",
+      "stage2": "A Tibetan mastiff has a broad, heavy outline, large head, thick neck ruff, and sturdy legs.",
+      "stage3": "A Tibetan mastiff’s mane-like ruff surrounds a broad face, while a thick tail curls over its back.",
+      "stage4": "A Tibetan mastiff stands with its bulky body and abundant coat prominent, often against an outdoor backdrop."
+    },
+    "Walker hound": {
+      "stage1": "A Walker hound has a short, smooth coat with white, black, and tan patches.",
+      "stage2": "A Walker hound has a lean, long-legged outline, drooping ears, and a straight, tapering tail.",
+      "stage3": "A Walker hound’s long muzzle and hanging ears sit above a white chest and tricolor, athletic body.",
+      "stage4": "A Walker hound stands on open ground, its tricolor coat and long-legged hound shape clearly visible."
+    },
+    "aircraft carrier": {
+      "stage1": "An aircraft carrier shows a broad gray deck and darker hull, with small contrasting aircraft and markings.",
+      "stage2": "An aircraft carrier has a long rectangular hull, a flat deck, and a raised blocklike island near one side.",
+      "stage3": "An aircraft carrier’s wide flight deck holds small aircraft, while its tall island rises along one edge.",
+      "stage4": "An aircraft carrier dominates the water, with a long deck, visible aircraft, and a raised control structure."
+    },
+    "ant": {
+      "stage1": "An ant has a dark or reddish-brown body with a smooth, slightly glossy surface.",
+      "stage2": "An ant has a small segmented outline, six thin legs, antennae, and a narrow waist.",
+      "stage3": "An ant’s rounded head and oval abdomen connect through a pinched waist, with legs and antennae extending outward.",
+      "stage4": "An ant appears as a tiny six-legged insect on a surface, its segmented body and antennae visible."
+    },
+    "ashcan": {
+      "stage1": "The ashcan is usually dull gray or dark green, with a matte, scuffed metal surface.",
+      "stage2": "The ashcan has a tall cylindrical outline, a rounded rim, and a flat circular base.",
+      "stage3": "The ashcan has a broad body, narrow top opening, and sometimes a fitted lid with side handles.",
+      "stage4": "An ashcan stands on a sidewalk or beside a building, its metal body and lid clearly visible."
+    },
+    "barrel": {
+      "stage1": "The barrel has brown wooden staves, dark grain, and contrasting metal bands.",
+      "stage2": "The barrel has a rounded cylindrical outline, bulging sides, and circular ends.",
+      "stage3": "Curved wooden strips run lengthwise around the barrel, held together by several rings.",
+      "stage4": "A barrel rests on the ground, with its broad wooden sides and circular top visible."
+    },
+    "beer bottle": {
+      "stage1": "The beer bottle is often brown or green glass, with glossy highlights and a dark interior.",
+      "stage2": "The beer bottle has a narrow neck, rounded shoulders, and a long straight-sided body.",
+      "stage3": "A small cap tops the beer bottle, above its neck and wider glass body.",
+      "stage4": "A beer bottle stands upright on a table, its colored glass and capped neck visible."
+    },
+    "black-footed ferret": {
+      "stage1": "The black-footed ferret has pale tan fur, a dark face mask, and nearly black feet.",
+      "stage2": "The black-footed ferret has a long, slim outline, short legs, and a narrow head.",
+      "stage3": "black-footed ferret: Its dark eye patches frame a small face, while its elongated body sits low on short legs.",
+      "stage4": "A black-footed ferret stands or crouches on the ground, its masked face and dark feet visible."
+    },
+    "bolete": {
+      "stage1": "The bolete has a brown, textured cap and a pale or yellowish spongy underside.",
+      "stage2": "The bolete has a broad rounded cap above a thick, upright stem.",
+      "stage3": "bolete: Its cap spreads like an umbrella over a sturdy stem, with pores visible beneath the cap.",
+      "stage4": "A bolete grows among forest leaves or soil, showing its cap and thick stem."
+    },
+    "bookshop": {
+      "stage1": "The bookshop is filled with colorful book spines against shelves of brown wood or dark metal.",
+      "stage2": "The bookshop interior has rectangular shelves, straight aisles, and rows of book-shaped blocks.",
+      "stage3": "bookshop: Tall shelves line the walls, with books arranged in horizontal rows and narrow walking space between them.",
+      "stage4": "A bookshop displays rows of books on shelves, often with a counter or reading area nearby."
+    },
+    "boxer": {
+      "stage1": "The boxer has a short fawn or brindle coat, often with a dark muzzle and white markings.",
+      "stage2": "The boxer has a muscular, square outline, broad chest, and short, sturdy legs.",
+      "stage3": "A boxer’s broad head has a short muzzle and folded ears above a strong, compact body.",
+      "stage4": "A boxer dog stands or sits in a yard or room, its stocky build and short muzzle visible."
+    },
+    "cannon": {
+      "stage1": "The cannon is usually dark gray or black, with a hard metal surface and occasional worn patches.",
+      "stage2": "The cannon has a long cylindrical barrel, a flared muzzle, and a low wheeled frame.",
+      "stage3": "cannon: Its barrel rests on a carriage between two large side wheels, aimed outward from the frame.",
+      "stage4": "A cannon sits on wheels outdoors or in a display area, with its barrel projecting forward."
+    },
+    "carousel": {
+      "stage1": "The carousel features bright painted colors, glossy panels, and decorative gold or white trim.",
+      "stage2": "The carousel forms a circular platform beneath a broad canopy, with vertical poles around its edge.",
+      "stage3": "carousel: Painted horses hang from poles beneath a striped roof, arranged in a ring around the central hub.",
+      "stage4": "A carousel stands in an amusement area, with colorful horses circling beneath its decorated canopy."
+    },
+    "carton": {
+      "stage1": "The carton has a matte paper surface, often white or brown with brightly colored printed areas.",
+      "stage2": "The carton has a boxy rectangular outline, flat sides, and folded edges.",
+      "stage3": "carton: Its panels meet at sharp corners, with folded flaps or a peaked top visible above the body.",
+      "stage4": "A carton sits on a shelf or table, its printed panels and folded top facing outward."
+    },
+    "catamaran": {
+      "stage1": "A catamaran shows bright white surfaces, dark trim, and smooth hulls against blue water.",
+      "stage2": "A catamaran has two long, parallel hull outlines joined by straight crosspieces beneath a broad sail.",
+      "stage3": "A catamaran has twin separated hulls, a raised deck between them, and a mast with taut sails.",
+      "stage4": "A catamaran sits on open water, its paired hulls and tall sail reflected in the surrounding waves."
+    },
+    "chime": {
+      "stage1": "A chime has shiny metallic tubes with silvery highlights and dark gaps between them.",
+      "stage2": "A chime forms a row or cluster of narrow hanging tubes with rounded lower edges.",
+      "stage3": "A chime has suspended tubes of different lengths beneath a small top bar, often with a central striker.",
+      "stage4": "A chime hangs from a frame, its metal tubes arranged in a neat cluster against a wall or open background."
+    },
+    "cliff": {
+      "stage1": "A cliff shows rough gray, brown, or reddish rock with uneven, textured surfaces.",
+      "stage2": "A cliff has a steep irregular outline, with jagged ledges above a sharply dropping face.",
+      "stage3": "A cliff presents layered rock walls, broken ledges, and a high rim above lower ground or water.",
+      "stage4": "A cliff rises above a valley, shore, or forest, its sheer rocky face dominating the landscape."
+    },
+    "clog": {
+      "stage1": "A clog has a smooth or grainy leather-like upper and a thick, often wooden-looking sole.",
+      "stage2": "A clog has a rounded toe, low heel, and a broad, enclosed upper with a clear shoe outline.",
+      "stage3": "A clog shows an open back, closed rounded toe, and a sturdy sole beneath its raised upper.",
+      "stage4": "A clog rests on a floor or display surface, viewed from the side with its thick sole and rounded toe visible."
+    },
+    "cocktail shaker": {
+      "stage1": "A cocktail shaker has reflective silver metal with bright highlights and smooth polished surfaces.",
+      "stage2": "A cocktail shaker forms a tall tapered cylinder, often with a narrow lid and rounded cap.",
+      "stage3": "A cocktail shaker has a broad lower cup, fitted top section, and small cap aligned vertically.",
+      "stage4": "A cocktail shaker stands on a counter, its shiny metal body and fitted lid clearly visible."
+    },
+    "combination lock": {
+      "stage1": "A combination lock has a metallic or dark finish, with contrasting numbered wheels and textured edges.",
+      "stage2": "A combination lock has a compact rectangular body beneath a curved U-shaped shackle.",
+      "stage3": "A combination lock shows several numbered wheels across its face and a thick curved shackle above.",
+      "stage4": "A combination lock hangs from a hasp or sits against a plain background, with its dial wheels facing forward."
+    },
+    "consomme": {
+      "stage1": "Consomme appears as clear amber or golden-brown liquid with a glossy surface in a pale bowl.",
+      "stage2": "Consomme forms a smooth, shallow pool with a curved surface line inside a round cup or bowl.",
+      "stage3": "Consomme fills a small bowl, its transparent broth revealing a few tiny floating garnish pieces.",
+      "stage4": "Consomme is served in a bowl or cup, showing clear golden broth on a table setting."
+    },
+    "coral reef": {
+      "stage1": "A coral reef displays vivid orange, pink, purple, and green textures against blue water.",
+      "stage2": "A coral reef has branching, rounded, and ruffled outlines clustered across an uneven underwater surface.",
+      "stage3": "A coral reef combines branching coral forms, bulbous patches, and small fish over a rocky seabed.",
+      "stage4": "A coral reef spreads beneath clear blue water, with colorful coral formations and fish filling the scene."
+    },
+    "crate": {
+      "stage1": "A crate shows rough brown wood or molded plastic, with dark gaps and worn textured surfaces.",
+      "stage2": "A crate has a box-shaped outline, straight edges, and repeated slats forming open rectangular sides.",
+      "stage3": "A crate has four upright sides joined at corners, with spaced slats and a flat base.",
+      "stage4": "A crate sits on a floor or stack, its open slatted sides revealing an empty or filled interior."
+    },
+    "cuirass": {
+      "stage1": "A cuirass has a hard metallic surface, often dark or silvery, with curved highlights and scuffs.",
+      "stage2": "A cuirass forms a broad, rounded chest-shaped shell with a high neckline and shaped lower edge.",
+      "stage3": "A cuirass has molded chest and back plates, curved shoulder openings, and fastening edges along its sides.",
+      "stage4": "A cuirass is displayed on a mannequin or armor stand, its rigid chest plates covering the torso."
+    },
+    "dalmatian": {
+      "stage1": "A dalmatian has a white coat marked with sharply contrasting black spots and short, smooth-looking fur.",
+      "stage2": "A dalmatian has a four-legged outline, rounded torso, narrow muzzle, floppy ears, and a tapering tail.",
+      "stage3": "A dalmatian’s black spots cover its body, with a dark nose at the muzzle and paws beneath its legs.",
+      "stage4": "A dalmatian stands on a floor or outdoors, its white body and black spots clearly visible."
+    },
+    "dishrag": {
+      "stage1": "A dishrag is a small cloth with muted colors, a soft, absorbent-looking surface, and visible creases.",
+      "stage2": "A dishrag has an irregular rectangular outline with loose, uneven edges and a flattened shape.",
+      "stage3": "A dishrag shows woven or looped fabric, folded corners, and wrinkles across its flat surface.",
+      "stage4": "A dishrag lies beside a sink or dishware, appearing as a rumpled rectangular piece of cloth."
+    },
+    "dome": {
+      "stage1": "A dome has a smooth, rounded surface in stone, metal, or glass, often in pale or muted colors.",
+      "stage2": "A dome has a curved arch-like outline over a broad base, forming a semicircular or bulbous shape.",
+      "stage3": "A dome rises above a supporting drum, with a small cap or lantern sometimes visible at its peak.",
+      "stage4": "A dome crowns a building, standing above walls or a roof against the surrounding sky."
+    },
+    "dugong": {
+      "stage1": "A dugong has a gray-brown body with smooth-looking skin and subtle lighter areas along its underside.",
+      "stage2": "A dugong has a broad, rounded body that narrows toward a paddle-shaped tail, with small front flippers.",
+      "stage3": "A dugong’s blunt head has a downturned snout, while its flippers and flattened tail extend from its body.",
+      "stage4": "A dugong swims underwater, its large gray body and flippers visible against blue water."
+    },
+    "ear": {
+      "stage1": "An ear has skin-colored tones and a smooth surface with darker shadows in its folds.",
+      "stage2": "An ear has an oval outer outline and a complex, curved shape with an open central hollow.",
+      "stage3": "An ear shows a raised outer rim, curled inner ridges, and a small lobe at its lower end.",
+      "stage4": "An ear appears on the side of a head, with its folds and opening visible beside the hair."
+    },
+    "electric guitar": {
+      "stage1": "An electric guitar has a glossy colored body, a dark fingerboard, and thin metallic strings.",
+      "stage2": "An electric guitar has a contoured body outline joined to a long, narrow neck and a small headstock.",
+      "stage3": "An electric guitar shows pickups, bridge, strings, frets, and tuning pegs arranged along its body and neck.",
+      "stage4": "An electric guitar rests on a stand or hangs against a wall, with its body and neck fully visible."
+    },
+    "file": {
+      "stage1": "A file has a metallic gray surface with a rough, ridged texture and a darker handle.",
+      "stage2": "A file has a long, narrow outline, a flat rectangular blade, and a handle extending from one end.",
+      "stage3": "A file’s toothed working surface runs along its blade, while its rounded handle sits beyond the tang.",
+      "stage4": "A file lies among workshop tools, its textured metal blade and handle visible on a work surface."
+    },
+    "fire screen": {
+      "stage1": "A fire screen has a dark metal frame and a fine mesh panel, sometimes with a reflective finish.",
+      "stage2": "A fire screen has a broad rectangular outline, supported by feet or a frame that may curve at the top.",
+      "stage3": "A fire screen’s mesh spans its frame, with side supports and decorative bars visible around the panel.",
+      "stage4": "A fire screen stands in front of a fireplace, its framed mesh separating the room from the hearth."
+    },
+    "frying pan": {
+      "stage1": "A frying pan has a dark or metallic cooking surface with a smooth, reflective sheen.",
+      "stage2": "A frying pan has a shallow circular bowl with a long, narrow handle extending from one side.",
+      "stage3": "A frying pan’s raised rim surrounds its flat base, while the handle joins the bowl at its edge.",
+      "stage4": "A frying pan sits on a stovetop or counter, its round bowl and projecting handle clearly visible."
+    },
+    "garbage truck": {
+      "stage1": "A garbage truck has a large painted body, often white or brightly colored, with dark tires and metal parts.",
+      "stage2": "A garbage truck has a boxy vehicle outline, a cab at the front, and a tall container behind it.",
+      "stage3": "A garbage truck shows a cab, paired wheels, rear loading area, and visible lifting or compaction machinery.",
+      "stage4": "A garbage truck stands on a street, with its cab and waste container visible against nearby buildings."
+    },
+    "golden retriever": {
+      "stage1": "The golden retriever has a golden, cream, or reddish coat with a soft, shaggy texture.",
+      "stage2": "The golden retriever has a broad outline, floppy ears, a long muzzle, and a sturdy body on four legs.",
+      "stage3": "The golden retriever has a dark nose, feathered tail, and long fur around its ears, chest, and legs.",
+      "stage4": "A golden retriever stands or sits on four legs, its friendly face and golden coat visible in an outdoor or home setting."
+    },
+    "goose": {
+      "stage1": "The goose has white, gray, or brown feathers, often with a smooth body and darker markings.",
+      "stage2": "The goose has a rounded body, long curved neck, small head, and short legs.",
+      "stage3": "The goose’s broad bill sits at the end of its long neck, with wings folded against its body.",
+      "stage4": "A goose stands or swims with its long neck raised, often among grass, water, or other birds."
+    },
+    "green mamba": {
+      "stage1": "The green mamba has glossy green scales, sometimes with lighter or darker patches along its slender body.",
+      "stage2": "The green mamba has a long, narrow outline with a tapered head and a winding, curved body.",
+      "stage3": "The green mamba’s small head, bright eyes, and slender body form a continuous series of curves.",
+      "stage4": "A green mamba lies coiled or stretched along a branch or leafy surface, its vivid green body clearly visible."
+    },
+    "hair slide": {
+      "stage1": "The hair slide has a smooth, shiny surface, often metallic or brightly colored, with a contrasting inner strip.",
+      "stage2": "The hair slide forms a narrow curved bar or clip, with a slim outline and rounded ends.",
+      "stage3": "The hair slide has two connected pieces, one arched over the other with a small opening between them.",
+      "stage4": "A hair slide is shown as a small decorative clip, sometimes holding a section of hair or resting on a plain surface."
+    },
+    "harvestman": {
+      "stage1": "The harvestman has a small brown, gray, or reddish body and thin, dark legs with a delicate texture.",
+      "stage2": "The harvestman has a compact rounded outline with eight very long, spindly legs radiating outward.",
+      "stage3": "The harvestman’s tiny central body connects to long jointed legs that spread widely around it.",
+      "stage4": "A harvestman rests on a leaf, wall, or ground, its small body surrounded by long, slender legs."
+    },
+    "holster": {
+      "stage1": "The holster has a dark brown, black, or tan surface, often smooth or visibly textured.",
+      "stage2": "The holster has a shaped pouch outline with a curved opening, seams, and a strap or belt loop.",
+      "stage3": "The holster’s fitted pocket has an open top, stitched edges, and attachments along one side or back.",
+      "stage4": "A holster appears as a belt-worn pouch, sometimes shown with a visible handle-shaped object tucked inside."
+    },
+    "horizontal bar": {
+      "stage1": "The horizontal bar has a long, solid surface, often dark or metallic, against a contrasting background.",
+      "stage2": "The horizontal bar is a straight, narrow rectangle extending sideways, with clean, parallel edges.",
+      "stage3": "The horizontal bar spans between two upright supports, forming a simple crosswise structure.",
+      "stage4": "A horizontal bar stretches across a frame or supports, appearing alone or within a gymnastic apparatus."
+    },
+    "hotdog": {
+      "stage1": "The hotdog has a reddish-brown sausage, a golden bun, and occasional bright toppings against the soft bread.",
+      "stage2": "The hotdog forms an elongated oval, with a curved sausage resting inside a split bun.",
+      "stage3": "The hotdog’s sausage runs lengthwise between two bun halves, with visible lines or patches of sauce.",
+      "stage4": "A hotdog sits in a bun, often topped with mustard or relish and shown on a plate or wrapper."
+    },
+    "hourglass": {
+      "stage1": "The hourglass has clear glass, pale or colored sand, and a frame that may be wood, metal, or plastic.",
+      "stage2": "The hourglass has two rounded chambers joined by a narrow waist, creating a symmetrical outline.",
+      "stage3": "The hourglass’s upper bulb narrows into a small neck above a lower bulb, with sand visible inside.",
+      "stage4": "An hourglass stands upright, sand falling between its glass chambers within a supporting frame."
+    },
+    "house finch": {
+      "stage1": "The house finch has brown, streaked feathers, often with red or orange color on the head and chest.",
+      "stage2": "The house finch has a small rounded body, short conical beak, short legs, and a tapered tail.",
+      "stage3": "The house finch’s streaked wings and back contrast with its compact head and sometimes brightly colored face and breast.",
+      "stage4": "A house finch perches on a branch or feeder, its small body and streaked feathers visible."
+    },
+    "iPod": {
+      "stage1": "The iPod has a smooth silver or black surface with a bright, glossy screen.",
+      "stage2": "The iPod has a slim rectangular outline, rounded corners, and a circular control wheel.",
+      "stage3": "The iPod’s screen sits above a round click wheel centered on its lower face.",
+      "stage4": "An iPod is a small rectangular music player, often shown with earbuds or resting beside other electronics."
+    },
+    "jellyfish": {
+      "stage1": "The jellyfish is translucent, with a pale, glossy bell and fine trailing strands.",
+      "stage2": "The jellyfish has a rounded umbrella-shaped outline and thin, wavy tentacles.",
+      "stage3": "The jellyfish’s domed bell sits above a cluster of dangling tentacles.",
+      "stage4": "A jellyfish floats in blue water, its translucent bell and trailing tentacles visible."
+    },
+    "king crab": {
+      "stage1": "The king crab has a mottled orange-red shell and rough, spiny legs.",
+      "stage2": "The king crab has a broad angular body surrounded by long, jointed legs.",
+      "stage3": "The king crab’s spiny shell is centered between extended legs and prominent claws.",
+      "stage4": "A king crab rests on a plain surface, displaying its broad shell, claws, and many legs."
+    },
+    "komondor": {
+      "stage1": "The komondor has a shaggy white coat made of thick, rope-like curls.",
+      "stage2": "The komondor has a large, shaggy outline, with corded fur obscuring its body shape.",
+      "stage3": "The komondor’s hanging white cords cover its body, framing a dark nose and face.",
+      "stage4": "A komondor stands on the ground, its long white cords draping nearly to its feet."
+    },
+    "ladybug": {
+      "stage1": "The ladybug has a glossy red shell with distinct black spots and dark legs.",
+      "stage2": "The ladybug has a small oval outline, a central shell seam, and rounded spots.",
+      "stage3": "The ladybug’s spotted wing covers meet along the back above its short legs.",
+      "stage4": "A ladybug rests on a green leaf, its red, black-spotted shell clearly visible."
+    },
+    "lion": {
+      "stage1": "The lion has tawny fur, with a thick golden-brown mane around its face.",
+      "stage2": "The lion has a broad head outline, rounded ears, and a mane forming a shaggy frame.",
+      "stage3": "The lion’s face sits within a full mane, with eyes, nose, and muzzle centered.",
+      "stage4": "A lion is shown against a natural landscape, its tawny body and mane visible."
+    },
+    "lipstick": {
+      "stage1": "The lipstick has a smooth colored tip and a shiny metallic or plastic casing.",
+      "stage2": "The lipstick has a narrow cylindrical tube with a slanted, rounded stick emerging from it.",
+      "stage3": "The lipstick’s colored bullet extends from an open tube, with the cap sometimes beside it.",
+      "stage4": "A lipstick stands upright on a flat surface, its exposed colored tip above the casing."
+    },
+    "malamute": {
+      "stage1": "The malamute has a thick gray, black, and white coat with a soft, dense texture.",
+      "stage2": "The malamute has a sturdy outline, pointed ears, a broad muzzle, and a bushy tail.",
+      "stage3": "The malamute’s masked face and upright ears rise above a thick body and plume-like tail.",
+      "stage4": "A malamute stands outdoors, its dense coat and bushy tail visible against the surroundings."
+    },
+    "meerkat": {
+      "stage1": "The meerkat has sandy tan fur, dark eye patches, and a lighter underside.",
+      "stage2": "The meerkat has a slim upright outline, small rounded ears, and a long tail.",
+      "stage3": "The meerkat’s narrow body stands vertically on hind legs, with forepaws held near its chest.",
+      "stage4": "A meerkat stands upright on sandy ground, its dark eye patches and long tail visible."
+    },
+    "miniature poodle": {
+      "stage1": "The miniature poodle has a curly, fluffy coat, often white, black, or brown.",
+      "stage2": "The miniature poodle has a compact outline, rounded clipped fur, and slender legs.",
+      "stage3": "The miniature poodle’s curly head and body are shaped into rounded tufts above its legs.",
+      "stage4": "A miniature poodle stands on a floor or lawn, its small body covered in tight curls."
+    },
+    "miniskirt": {
+      "stage1": "A miniskirt has a dominant fabric color and a smooth, pleated, or patterned texture.",
+      "stage2": "A miniskirt has a short, roughly rectangular outline, a curved waistband, and a flared or straight hem.",
+      "stage3": "A miniskirt shows a waistband above a short fabric panel, sometimes with pleats, pockets, or a visible fastener.",
+      "stage4": "A miniskirt is a short garment seen on a person or displayed on a hanger."
+    },
+    "missile": {
+      "stage1": "A missile has a smooth metal or painted surface, often in gray, green, or white.",
+      "stage2": "A missile has a long, narrow outline, a pointed nose, and a cylindrical body with fins.",
+      "stage3": "A missile shows a tapered front, central tube, and angular tail fins arranged around the rear.",
+      "stage4": "A missile appears as a finned, rocket-shaped object on a launcher, vehicle, or display stand."
+    },
+    "mixing bowl": {
+      "stage1": "A mixing bowl has a shiny or matte surface in metal, glass, ceramic, or plastic.",
+      "stage2": "A mixing bowl has a wide circular rim, rounded sides, and a curved bowl-shaped outline.",
+      "stage3": "A mixing bowl has an open top, sloping sides, and a rounded base, sometimes with handles or a pouring lip.",
+      "stage4": "A mixing bowl is a deep open vessel, often shown on a kitchen counter beside utensils or ingredients."
+    },
+    "nematode": {
+      "stage1": "A nematode appears as a tiny, pale, translucent thread against a contrasting background.",
+      "stage2": "A nematode has a narrow, elongated outline with smoothly rounded ends and a gently curved body.",
+      "stage3": "A nematode shows a thin, unsegmented body that curves or coils, sometimes visible under magnification.",
+      "stage4": "A nematode appears as a slender worm-like organism in a magnified image or among soil and water."
+    },
+    "oboe": {
+      "stage1": "An oboe has a dark, polished wooden body with small reflective silver keys.",
+      "stage2": "An oboe has a long, narrow outline, a flared bell, and a thin double-reed tip.",
+      "stage3": "An oboe shows a straight keyed body between a small reed at the top and a bell at the bottom.",
+      "stage4": "An oboe is a slender woodwind instrument, often pictured upright beside other orchestral instruments."
+    },
+    "orange": {
+      "stage1": "An orange has bright orange skin with a pebbled, dimpled texture.",
+      "stage2": "An orange has a roughly round outline, sometimes slightly flattened at the top and bottom.",
+      "stage3": "An orange shows a dimpled rind, with a small stem or leaf sometimes visible at one end.",
+      "stage4": "An orange is a round citrus fruit, often shown whole or cut open beside other fruit."
+    },
+    "organ": {
+      "stage1": "An organ often has dark wood, pale keys, and rows of contrasting stops or pipes.",
+      "stage2": "An organ has a broad, boxy outline with a keyboard and, in some views, tall vertical pipes.",
+      "stage3": "An organ shows keys below control knobs, with a raised bank of pipes or panels behind them.",
+      "stage4": "An organ is a large keyboard instrument, often pictured in a church or concert hall."
+    },
+    "parallel bars": {
+      "stage1": "Parallel bars have smooth wooden or metal rails, often in natural wood or muted colors.",
+      "stage2": "Parallel bars form two long, straight horizontal lines supported by pairs of upright posts.",
+      "stage3": "Parallel bars show two evenly spaced rails running side by side above a sturdy frame of supports.",
+      "stage4": "Parallel bars stand on a gym floor, forming a raised apparatus with two parallel handrails."
+    },
+    "pencil box": {
+      "stage1": "A pencil box has a colored plastic, metal, or fabric surface, often smooth or patterned.",
+      "stage2": "A pencil box has a compact rectangular outline with straight sides, rounded corners, and a fitted lid.",
+      "stage3": "A pencil box shows a hinged or sliding top, with pencils or small supplies sometimes visible inside.",
+      "stage4": "A pencil box is a small rectangular container, often shown on a desk beside school supplies."
+    },
+    "photocopier": {
+      "stage1": "A photocopier has a mostly white, gray, or black plastic body with smooth panels and dark glass.",
+      "stage2": "A photocopier has a bulky rectangular outline, a flat top lid, and a projecting paper tray.",
+      "stage3": "A photocopier shows a glass scanning bed beneath a hinged lid, with controls and paper trays along its sides.",
+      "stage4": "A photocopier is a large office machine, often shown beside stacked paper or other office equipment."
+    },
+    "poncho": {
+      "stage1": "A poncho has broad areas of woven color, often with visible stripes, checks, or a coarse fabric texture.",
+      "stage2": "A poncho forms a loose, roughly square outline with a central neck opening and irregular hanging edges.",
+      "stage3": "A poncho shows a head opening, draped fabric panels, and corners falling around the wearer’s body.",
+      "stage4": "A poncho is a loose outer garment draped over a person, often displaying colorful woven patterns."
+    },
+    "prayer rug": {
+      "stage1": "A prayer rug has a dense, soft-looking surface with colorful borders and patterned central areas.",
+      "stage2": "A prayer rug is a flat rectangle outlined by straight edges, often framing a pointed arch design.",
+      "stage3": "A prayer rug shows a central niche-like motif surrounded by decorative borders and repeated patterns.",
+      "stage4": "A prayer rug lies flat on a floor, with an ornate arch motif and patterned borders visible."
+    },
+    "reel": {
+      "stage1": "A reel has a hard, smooth or ribbed surface, often with contrasting circular sides and a central hub.",
+      "stage2": "A reel has a round outline with two disk-shaped flanges around a narrow central cylinder.",
+      "stage3": "A reel shows circular side plates, a central axle opening, and material wound between its flanges.",
+      "stage4": "A reel is a spool-shaped object, often shown with wire, film, or thread wrapped around its center."
+    },
+    "rhinoceros beetle": {
+      "stage1": "A rhinoceros beetle has a glossy dark brown or black shell with hard, smooth-looking surfaces.",
+      "stage2": "A rhinoceros beetle has an oval body outline, six jointed legs, and a curved horn projecting forward.",
+      "stage3": "A rhinoceros beetle shows a domed wing case, segmented legs, antennae, and a prominent head horn.",
+      "stage4": "A rhinoceros beetle appears as a dark, horned insect with six legs, often photographed on foliage or ground."
+    },
+    "robin": {
+      "stage1": "A robin has smooth feathers in brown, gray, and orange-red areas, with a pale underside.",
+      "stage2": "A robin has a compact oval body, rounded head, short beak, and thin legs.",
+      "stage3": "A robin shows an orange-red breast, dark eye, pointed bill, folded wings, and upright stance.",
+      "stage4": "A robin is a small songbird with an orange-red breast, often perched on a branch or standing on grass."
+    },
+    "rock beauty": {
+      "stage1": "A rock beauty has smooth, glossy scales in vivid yellow and black patches.",
+      "stage2": "A rock beauty has a flattened oval body with a rounded profile, small fins, and a forked tail.",
+      "stage3": "A rock beauty shows a dark face, bright yellow body areas, black bands, and flowing dorsal and anal fins.",
+      "stage4": "A rock beauty is a brightly patterned reef fish, with yellow and black markings against an underwater background."
+    },
+    "school bus": {
+      "stage1": "A school bus has a bright yellow painted body, dark windows, and black rubber tires.",
+      "stage2": "A school bus has a long boxy outline, flat sides, a rectangular windshield, and round wheels.",
+      "stage3": "A school bus shows rows of windows, folding entrance doors, wheel wells, and a front grille.",
+      "stage4": "A school bus is a large yellow vehicle, often shown on a road or beside a school."
+    },
+    "scoreboard": {
+      "stage1": "A scoreboard has a flat panel with contrasting colored sections, bright numerals, or dark display areas.",
+      "stage2": "A scoreboard forms a large rectangular outline divided into smaller panels and rows.",
+      "stage3": "A scoreboard shows grouped number displays, labels, and often a clock arranged across its panel.",
+      "stage4": "A scoreboard is a display panel with scores and numbers, commonly visible above a sports field or court."
+    },
+    "slot": {
+      "stage1": "A slot is a narrow dark opening contrasting with the solid surface around it.",
+      "stage2": "A slot appears as a thin rectangular or slit-shaped gap with straight, parallel edges.",
+      "stage3": "A slot is a recessed opening in a panel, sometimes accompanied by buttons or a small display.",
+      "stage4": "A slot is a narrow opening in a machine or surface, often visible on a vending or arcade machine."
+    },
+    "snorkel": {
+      "stage1": "A snorkel has a smooth, brightly colored or dark tube with a contrasting mouthpiece.",
+      "stage2": "A snorkel forms a long curved tube outline, ending in a bent top and a short mouthpiece.",
+      "stage3": "A snorkel shows an upright breathing tube, curved upper tip, and mouthpiece attached near the lower end.",
+      "stage4": "A snorkel is a curved breathing tube worn beside a diver’s face, often shown with a mask underwater."
+    },
+    "solar dish": {
+      "stage1": "The solar dish has a pale metallic surface with smooth, reflective patches.",
+      "stage2": "The solar dish forms a broad circular outline with a shallow bowl-shaped center.",
+      "stage3": "The solar dish has a concave reflector, central receiver, and angled support frame.",
+      "stage4": "A large solar dish stands on a metal mount, aimed toward open sky."
+    },
+    "spider web": {
+      "stage1": "The spider web consists of fine silvery strands against a darker background.",
+      "stage2": "The spider web forms a delicate circular outline with radiating and curved lines.",
+      "stage3": "The spider web has a central hub joined to concentric threads by spokes.",
+      "stage4": "A spider web stretches between branches or surfaces, its fine strands visible in the light."
+    },
+    "stage": {
+      "stage1": "The stage has broad dark flooring, bright patches, and textured scenery.",
+      "stage2": "The stage appears as a wide rectangular platform with a straight front edge.",
+      "stage3": "The stage has an open platform, raised backdrop, and visible lighting or props.",
+      "stage4": "A stage faces rows of seats, with performers or set pieces under overhead lights."
+    },
+    "street sign": {
+      "stage1": "The street sign has a smooth colored face and a contrasting border or lettering.",
+      "stage2": "The street sign has a flat rectangular or circular outline on a narrow post.",
+      "stage3": "The street sign displays visible markings on a panel attached to a vertical pole.",
+      "stage4": "A street sign stands beside a road or sidewalk, with its face directed toward passersby."
+    },
+    "tank": {
+      "stage1": "The tank has dark, matte metal surfaces with dusty or worn textures.",
+      "stage2": "The tank has a low rectangular body, angular turret, and long projecting barrel.",
+      "stage3": "The tank has tracks along its base, a rotating turret above, and a forward-pointing cannon.",
+      "stage4": "A tank sits on rough ground, its armored hull and gun barrel clearly visible."
+    },
+    "theater curtain": {
+      "stage1": "The theater curtain shows rich red fabric with deep shadows and soft folds.",
+      "stage2": "The theater curtain forms a broad hanging rectangle with scalloped or folded edges.",
+      "stage3": "The theater curtain has pleated panels gathered along a horizontal upper rail.",
+      "stage4": "A theater curtain frames a stage opening, hanging in heavy folds beside the performance area."
+    },
+    "three-toed sloth": {
+      "stage1": "The three-toed sloth has shaggy brown-gray fur and a lighter face.",
+      "stage2": "The three-toed sloth has a rounded body, small head, and long curved limbs.",
+      "stage3": "The three-toed sloth hangs with hooked claws gripping a branch and its limbs dangling.",
+      "stage4": "A three-toed sloth clings to a tree branch amid green leaves."
+    },
+    "tile roof": {
+      "stage1": "The tile roof shows rows of reddish or brown tiles with rough, curved surfaces.",
+      "stage2": "The tile roof forms a sloping plane edged by repeated rounded tile shapes.",
+      "stage3": "The tile roof has overlapping rows that follow a ridge and descend toward the eaves.",
+      "stage4": "A tile roof covers a building, its patterned rows visible against the sky."
+    },
+    "tobacco shop": {
+      "stage1": "The tobacco shop has a colorful storefront with glass, signs, and varied merchandise.",
+      "stage2": "The tobacco shop has a rectangular entrance and broad display windows within a framed facade.",
+      "stage3": "The tobacco shop shows a doorway, window displays, and signs arranged across its front.",
+      "stage4": "A tobacco shop occupies a street-level storefront, with products and lettering visible through its windows."
+    },
+    "toucan": {
+      "stage1": "The toucan has glossy black feathers, a bright bill, and patches of vivid color.",
+      "stage2": "The toucan has a compact oval body, rounded head, and oversized curved beak.",
+      "stage3": "The toucan's large bill projects from its head above a short tail and gripping feet.",
+      "stage4": "A toucan perches on a branch among tropical leaves, its colorful oversized bill prominent."
+    },
+    "triceratops": {
+      "stage1": "A triceratops has mottled gray-green, rough-looking skin.",
+      "stage2": "A triceratops has a bulky oval body, four sturdy legs, and a large angular head outline.",
+      "stage3": "A triceratops shows three facial horns and a broad bony frill behind its head.",
+      "stage4": "A triceratops stands on four legs, often pictured against a plain or natural background."
+    },
+    "trifle": {
+      "stage1": "A trifle shows colorful layers of cream, cake, fruit, and glossy jelly.",
+      "stage2": "A trifle forms stacked horizontal bands inside a rounded glass bowl.",
+      "stage3": "A trifle has visible layers topped with cream, fruit pieces, or decorative sprinkles.",
+      "stage4": "A trifle sits in a clear serving bowl, displaying its layered dessert against a tabletop."
+    },
+    "unicycle": {
+      "stage1": "A unicycle combines a dark rubber tire, metallic parts, and a narrow seat.",
+      "stage2": "A unicycle has one circular wheel beneath a straight frame and small saddle.",
+      "stage3": "A unicycle shows pedals on either side of the central wheel, with a seat post above.",
+      "stage4": "A unicycle stands upright on its single wheel, often shown alone or beside a rider."
+    },
+    "upright": {
+      "stage1": "An upright piano has a dark polished wooden surface with contrasting pale keys.",
+      "stage2": "An upright piano forms a tall rectangular cabinet above a short keyboard.",
+      "stage3": "An upright piano shows a row of keys across the front and a raised upper panel.",
+      "stage4": "An upright piano stands against an indoor wall, with its keyboard facing outward."
+    },
+    "vase": {
+      "stage1": "A vase may have glossy, matte, or patterned surfaces in varied colors.",
+      "stage2": "A vase has a hollow rounded body, a narrower neck, and an open rim.",
+      "stage3": "A vase often widens at the base and curves inward toward its mouth.",
+      "stage4": "A vase stands on a flat surface, sometimes holding flowers against an indoor background."
+    },
+    "white wolf": {
+      "stage1": "A white wolf has thick pale fur, often shaded gray around its face and legs.",
+      "stage2": "A white wolf has a long body, pointed ears, four legs, and a bushy tail.",
+      "stage3": "A white wolf shows an elongated muzzle, upright ears, and dense fur around its neck.",
+      "stage4": "A white wolf stands or walks across snowy ground, often with a pale natural backdrop."
+    },
+    "wok": {
+      "stage1": "A wok has a dark, smooth or seasoned metal surface with a dull sheen.",
+      "stage2": "A wok forms a broad, deep rounded bowl, sometimes with handles on its sides.",
+      "stage3": "A wok has a curved basin with a wide rim and one or two projecting handles.",
+      "stage4": "A wok rests on a stovetop or counter, its open bowl facing upward."
+    },
+    "worm fence": {
+      "stage1": "A worm fence consists of weathered wooden rails in brown and gray tones.",
+      "stage2": "A worm fence forms a zigzag outline from long rails stacked at alternating angles.",
+      "stage3": "A worm fence has interlocking rails arranged in repeated V-shaped bends without upright posts.",
+      "stage4": "A worm fence crosses a grassy field in a zigzag line, often beneath an open sky."
+    },
+    "yawl": {
+      "stage1": "A yawl has a white hull with dark trim and fabric sails in pale or muted colors.",
+      "stage2": "A yawl has a long pointed hull beneath a mast and triangular sail outlines.",
+      "stage3": "A yawl shows two masts, with a smaller aft mast behind the main mast.",
+      "stage4": "A yawl sails across open water with its sails raised against a distant horizon."
+    }
+  }
+}
