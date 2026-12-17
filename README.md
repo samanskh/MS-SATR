@@ -1,6 +1,4 @@
-# MS-SATR: Multi-Stage Semantic Anchoring and
-Transductive Refinement for Few-Shot Image
-Classification
+# MS-SATR: Multi-Stage Semantic Anchoring and Transductive Refinement for Few-Shot Image Classification
 
 **Stage-Aware Semantic Prototype Fusion and Transductive Refinement for Few-Shot Image Classification**
 
